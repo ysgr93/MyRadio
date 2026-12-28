@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/news/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 아침 6시에 도착하는 2인 대화식 뉴스 브리핑</description>
-    <lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
     <generator>MyRadio-rss</generator>
     <itunes:author>아침 뉴스 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/news/cover.png" />
     <itunes:category text="News" />
+    <item>
+      <title>2026-12-29 (화) — 美 쿠바 공습 속보 · 조희대 첫 변론준비기일 · 한은 보복설 부인</title>
+      <guid isPermaLink="false">MyRadio-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0900</pubDate>
+      <description>아침 속보: 미국 F-35 쿠바 아바나항 공습과 쿠바 대미 단교 선언. 본편 주요 소식: 조희대 대법원장 탄핵심판 첫 변론준비기일과 국회 일몰법 8건 필리버스터 대치 / 한은 세종 이전 보복설 정부 반박과 예보 신입 입사 포기 / 관세청 여행자 세관신고 웹 해킹(86만 명 추정) / 2026 국방과학기술조사서(선진권 58%) / SK하이닉스 HBM4E 8단 양산 / 2024년 국가암등록통계 생존율 74.4% / 아스널 1-1 무승부(맥스 다우먼 선발).</description>
+      <enclosure url="https://ysgr93.github.io/MyRadio/news/episodes/2026-12-29.mp3" length="10976492" type="audio/mpeg" />
+      <itunes:duration>00:22:52</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-28 (월) — 조희대 탄핵 후폭풍 · 1월 제조업 경기 전망 · 오리온 협력사 해킹</title>
       <guid isPermaLink="false">MyRadio-2026-12-28</guid>
