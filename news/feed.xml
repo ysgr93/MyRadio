@@ -2,8 +2,8 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>아침 뉴스 라디오</title>
-    <link>https://ysgr93.github.io/MyRadio/</link>
-    <atom:link href="https://ysgr93.github.io/MyRadio/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://ysgr93.github.io/MyRadio/news/</link>
+    <atom:link href="https://ysgr93.github.io/MyRadio/news/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 아침 6시에 도착하는 2인 대화식 뉴스 브리핑</description>
     <lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0900</lastBuildDate>
@@ -12,14 +12,14 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <itunes:image href="https://ysgr93.github.io/MyRadio/cover.png" />
+    <itunes:image href="https://ysgr93.github.io/MyRadio/news/cover.png" />
     <itunes:category text="News" />
     <item>
       <title>2026-12-28 (월) — 조희대 탄핵 후폭풍 · 1월 제조업 경기 전망 · 오리온 협력사 해킹</title>
       <guid isPermaLink="false">MyRadio-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
       <description>오늘의 주요 소식: 조희대 대법원장 탄핵소추 후폭풍과 29일 국회 본회의·헌법재판소 변론준비기일 / 2027년 1월 제조업 업황 전망지수 92 / 오리온 협력사 시스템 해킹으로 개인정보 2,440건 유출 / 경찰 수사지원 AI 2.0 정식 운영 / 20대 신규채용이 60세 이상에 첫 역전 / 출근길 눈·빙판길 / 아스널, 크리스털 팰리스와 1-1 무승부.</description>
-      <enclosure url="https://ysgr93.github.io/MyRadio/episodes/2026-12-28.mp3" length="9779564" type="audio/mpeg" />
+      <enclosure url="https://ysgr93.github.io/MyRadio/news/episodes/2026-12-28.mp3" length="9779564" type="audio/mpeg" />
       <itunes:duration>00:20:22</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -30,7 +30,7 @@
       <guid isPermaLink="false">MyRadio-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
       <description>오늘의 주요 소식: 제2차 공공기관 지방이전 계획 발표(174곳 이전 선정) / 미 의회 대중 AI·반도체 수출통제 강화법 통과와 국내 증시·환율 / 조희대 대법원장 탄핵소추 여파 및 국회 필리버스터 / 국방·북한·항공우주 소식 / 충남 서천 규모 3.6 지진과 성탄절 이후 한파 / 아스널 소식.</description>
-      <enclosure url="https://ysgr93.github.io/MyRadio/episodes/2026-12-24.mp3" length="9128684" type="audio/mpeg" />
+      <enclosure url="https://ysgr93.github.io/MyRadio/news/episodes/2026-12-24.mp3" length="9128684" type="audio/mpeg" />
       <itunes:duration>00:19:01</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
