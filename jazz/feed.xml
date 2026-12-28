@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>재즈 라디오</title>
+    <link>https://ysgr93.github.io/morning-news-radio/jazz/</link>
+    <atom:link href="https://ysgr93.github.io/morning-news-radio/jazz/feed.xml" rel="self" type="application/rss+xml" />
+    <language>ko</language>
+    <description>평일 오후 3시에 도착하는 재즈 해설과 곡 사연</description>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <generator>jazz-radio-rss</generator>
+    <itunes:author>재즈 라디오</itunes:author>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://ysgr93.github.io/morning-news-radio/jazz/cover.png" />
+    <itunes:category text="Music" />
+    <item>
+      <title>2026-12-24 (목) — 재즈의 탄생과 루이 암스트롱</title>
+      <guid isPermaLink="false">jazz-radio-2026-12-24-ep01</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0900</pubDate>
+      <description>오늘의 주제: 재즈의 탄생과 루이 암스트롱. 미국 남부 항구 도시 뉴올리언스에서 태어난 재즈가 루이 암스트롱을 만나 ‘한 사람의 이야기를 들려주는 음악’으로 바뀌기까지. 오늘의 3곡: Heebie Jeebies (1926) / West End Blues (1928) / What a Wonderful World (1967) — 루이 암스트롱.</description>
+      <enclosure url="https://ysgr93.github.io/morning-news-radio/jazz/episodes/2026-12-24-ep01.mp3" length="6227426" type="audio/mpeg" />
+      <itunes:duration>00:08:39</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
