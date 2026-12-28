@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>재즈 라디오</title>
     <link>https://ysgr93.github.io/MyRadio/jazz/</link>
@@ -18,7 +18,19 @@
       <title>2026-12-24 (목) — 재즈의 탄생과 루이 암스트롱</title>
       <guid isPermaLink="false">jazz-radio-2026-12-24-ep01</guid>
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0900</pubDate>
-      <description>오늘의 주제: 재즈의 탄생과 루이 암스트롱. 미국 남부 항구 도시 뉴올리언스에서 태어난 재즈가 루이 암스트롱을 만나 ‘한 사람의 이야기를 들려주는 음악’으로 바뀌기까지. 오늘의 3곡: Heebie Jeebies (1926) / West End Blues (1928) / What a Wonderful World (1967) — 루이 암스트롱.</description>
+      <description>오늘의 주제: 재즈의 탄생과 루이 암스트롱
+미국 남부 항구 도시 뉴올리언스에서 태어난 재즈가 루이 암스트롱을 만나 ‘한 사람의 이야기를 들려주는 음악’으로 바뀌기까지.
+
+🎧 재즈 라디오 플레이리스트 (Apple Music): https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm
+
+🎵 오늘의 3곡 (개별 Apple Music 링크):
+1. Heebie Jeebies (1926) — 루이 암스트롱
+   https://music.apple.com/kr/album/heebie-jeebies/193896088?i=193896570
+2. West End Blues (1928) — 루이 암스트롱
+   https://music.apple.com/kr/album/west-end-blues/194021777?i=194022175
+3. What a Wonderful World (1967) — 루이 암스트롱
+   https://music.apple.com/kr/album/what-a-wonderful-world/1440787250?i=1440787254</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;오늘의 주제:&lt;/strong&gt; 재즈의 탄생과 루이 암스트롱&lt;/p&gt;&lt;p&gt;미국 남부 항구 도시 뉴올리언스에서 태어난 재즈가 루이 암스트롱을 만나 ‘한 사람의 이야기를 들려주는 음악’으로 바뀌기까지.&lt;/p&gt;&lt;p&gt;🎧 &lt;a href="https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm"&gt;재즈 라디오 플레이리스트 열기 (Apple Music)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;🎵 오늘의 3곡&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/heebie-jeebies/193896088?i=193896570"&gt;Heebie Jeebies (1926) — 루이 암스트롱&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/west-end-blues/194021777?i=194022175"&gt;West End Blues (1928) — 루이 암스트롱&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/what-a-wonderful-world/1440787250?i=1440787254"&gt;What a Wonderful World (1967) — 루이 암스트롱&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</content:encoded>
       <enclosure url="https://ysgr93.github.io/MyRadio/jazz/episodes/2026-12-24-ep01.mp3" length="6227426" type="audio/mpeg" />
       <itunes:duration>00:08:39</itunes:duration>
       <itunes:episode>1</itunes:episode>
