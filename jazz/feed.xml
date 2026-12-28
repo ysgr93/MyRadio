@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/jazz/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 오후 3시에 도착하는 재즈 해설과 곡 사연</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 +0900</lastBuildDate>
     <generator>jazz-radio-rss</generator>
     <itunes:author>재즈 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/jazz/cover.png" />
     <itunes:category text="Music" />
+    <item>
+      <title>2026-12-28 (월) — 스윙 시대와 듀크 엘링턴·빌리 스트레이혼</title>
+      <guid isPermaLink="false">jazz-radio-2026-12-28-ep02</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 +0900</pubDate>
+      <description>오늘의 주제: 스윙 시대와 듀크 엘링턴·빌리 스트레이혼
+1930~40년대 빅밴드 스윙을 이끈 듀크 엘링턴과 편곡자 빌리 스트레이혼. 78회전 음반의 3분 제약, 방송 금지 소동 속에서 태어난 세 곡의 사연을 담았습니다.
+
+🎧 재즈 라디오 플레이리스트 (Apple Music): https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm
+
+🎵 오늘의 3곡 (개별 Apple Music 링크):
+1. Ko-Ko (1940) — Duke Ellington &amp; His Famous Orchestra
+   https://music.apple.com/kr/album/ko-ko-take-2/164149672?i=164149894
+2. Chelsea Bridge (1941) — Duke Ellington &amp; His Famous Orchestra
+   https://music.apple.com/kr/album/chelsea-bridge/164149672?i=164151240
+3. Take the "A" Train (1941) — Duke Ellington &amp; His Famous Orchestra
+   https://music.apple.com/kr/album/take-the-a-train/164149672?i=164150708</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;오늘의 주제:&lt;/strong&gt; 스윙 시대와 듀크 엘링턴·빌리 스트레이혼&lt;/p&gt;&lt;p&gt;1930~40년대 빅밴드 스윙을 이끈 듀크 엘링턴과 편곡자 빌리 스트레이혼. 78회전 음반의 3분 제약, 방송 금지 소동 속에서 태어난 세 곡의 사연을 담았습니다.&lt;/p&gt;&lt;p&gt;🎧 &lt;a href="https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm"&gt;재즈 라디오 플레이리스트 열기 (Apple Music)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;🎵 오늘의 3곡&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/ko-ko-take-2/164149672?i=164149894"&gt;Ko-Ko (1940) — Duke Ellington &amp;amp; His Famous Orchestra&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/chelsea-bridge/164149672?i=164151240"&gt;Chelsea Bridge (1941) — Duke Ellington &amp;amp; His Famous Orchestra&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/take-the-a-train/164149672?i=164150708"&gt;Take the &amp;quot;A&amp;quot; Train (1941) — Duke Ellington &amp;amp; His Famous Orchestra&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+      <enclosure url="https://ysgr93.github.io/MyRadio/jazz/episodes/2026-12-28-ep02.mp3" length="8563400" type="audio/mpeg" />
+      <itunes:duration>00:11:54</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-24 (목) — 재즈의 탄생과 루이 암스트롱</title>
       <guid isPermaLink="false">jazz-radio-2026-12-24-ep01</guid>
