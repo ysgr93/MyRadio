@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/jazz/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 오후 3시에 도착하는 재즈 해설과 곡 사연</description>
-    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 +0900</lastBuildDate>
     <generator>jazz-radio-rss</generator>
     <itunes:author>재즈 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/jazz/cover.png" />
     <itunes:category text="Music" />
+    <item>
+      <title>2026-12-29 (화) — 스윙 보컬과 클라리넷 — 베니 굿맨과 빌리 홀리데이</title>
+      <guid isPermaLink="false">jazz-radio-2026-12-29-ep03</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0900</pubDate>
+      <description>오늘의 주제: 스윙 보컬과 클라리넷 — 베니 굿맨과 빌리 홀리데이
+1930~40년대 스윙을 이끈 클라리넷의 베니 굿맨과 마이크 앞에서 자기 이야기를 노래한 빌리 홀리데이. 존 해먼드의 올스타 녹음, 사보이 볼룸의 대표곡, 그리고 세상에 남은 대표곡 세 곡의 사연을 쉽고 담백하게 담았습니다.
+
+🎧 재즈 라디오 플레이리스트 (Apple Music): https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm
+
+🎵 오늘의 3곡 (개별 Apple Music 링크):
+1. What a Little Moonlight Can Do (1935) — Teddy Wilson and His Orchestra (Billie Holiday, Benny Goodman)
+   https://music.apple.com/kr/album/what-a-little-moonlight-can-do-78rpm-version/398981661?i=398981903
+2. Stompin' at the Savoy (1936) — Benny Goodman and His Orchestra
+   https://music.apple.com/kr/album/stompin-at-the-savoy/724305368?i=724307375
+3. God Bless the Child (1941) — Billie Holiday (Eddie Heywood and His Orchestra)
+   https://music.apple.com/kr/album/god-bless-the-child-78rpm-version/398981661?i=398981730</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;오늘의 주제:&lt;/strong&gt; 스윙 보컬과 클라리넷 — 베니 굿맨과 빌리 홀리데이&lt;/p&gt;&lt;p&gt;1930~40년대 스윙을 이끈 클라리넷의 베니 굿맨과 마이크 앞에서 자기 이야기를 노래한 빌리 홀리데이. 존 해먼드의 올스타 녹음, 사보이 볼룸의 대표곡, 그리고 세상에 남은 대표곡 세 곡의 사연을 쉽고 담백하게 담았습니다.&lt;/p&gt;&lt;p&gt;🎧 &lt;a href="https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm"&gt;재즈 라디오 플레이리스트 열기 (Apple Music)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;🎵 오늘의 3곡&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/what-a-little-moonlight-can-do-78rpm-version/398981661?i=398981903"&gt;What a Little Moonlight Can Do (1935) — Teddy Wilson and His Orchestra (Billie Holiday, Benny Goodman)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/stompin-at-the-savoy/724305368?i=724307375"&gt;Stompin&amp;#x27; at the Savoy (1936) — Benny Goodman and His Orchestra&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/god-bless-the-child-78rpm-version/398981661?i=398981730"&gt;God Bless the Child (1941) — Billie Holiday (Eddie Heywood and His Orchestra)&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+      <enclosure url="https://ysgr93.github.io/MyRadio/jazz/episodes/2026-12-29-ep03.mp3" length="7355289" type="audio/mpeg" />
+      <itunes:duration>00:10:13</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-28 (월) — 스윙 시대와 듀크 엘링턴·빌리 스트레이혼</title>
       <guid isPermaLink="false">jazz-radio-2026-12-28-ep02</guid>
