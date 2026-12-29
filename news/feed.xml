@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/news/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 아침 6시에 도착하는 2인 대화식 뉴스 브리핑</description>
-    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0900</lastBuildDate>
     <generator>MyRadio-rss</generator>
     <itunes:author>아침 뉴스 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/news/cover.png" />
     <itunes:category text="News" />
+    <item>
+      <title>2026-12-30 (수) — 쿠바 공습 유엔 안보리 · 직장인 소득세·식대 개편 · 조희대 첫 기일 (축약판)</title>
+      <guid isPermaLink="false">MyRadio-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+      <description>오늘의 주요 소식(축약판): 미국 쿠바 공습 여진과 유엔 안보리 긴급회의(영국 지지 불가·미 민주 예산 차단 검토) / 직장인 소득세 하위 2개 과표 구간 상향(연봉 5천만 원 약 19만 원·8천5백만 원 약 55만 원 감세)과 식대 비과세 월 25만 원 / 가맹사업법 시행령 개정안 통과 / 조희대 대법원장 탄핵심판 첫 변론준비기일과 국회 본회의(파병 연장 4건·일몰 3건 통과) / 핵잠 연료봉 국내 제조 추진·한화에어로 페리지 협약·스페이스X 루나링크 / 제주항공 참사 2년 중간보고서·코스피 5,238.44·아스널 사카 훈련 복귀.</description>
+      <enclosure url="https://ysgr93.github.io/MyRadio/news/episodes/2026-12-30.mp3" length="3652268" type="audio/mpeg" />
+      <itunes:duration>00:07:36</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-29 (화) — 美 쿠바 공습 속보 · 조희대 첫 변론준비기일 · 한은 보복설 부인</title>
       <guid isPermaLink="false">MyRadio-2026-12-29</guid>
