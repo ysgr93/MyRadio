@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/jazz/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 오후 3시에 도착하는 재즈 해설과 곡 사연</description>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0900</lastBuildDate>
     <generator>jazz-radio-rss</generator>
     <itunes:author>재즈 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/jazz/cover.png" />
     <itunes:category text="Music" />
+    <item>
+      <title>2026-12-30 (수) — 루이의 웃는 노래 — 무대와 영화 속의 루이</title>
+      <guid isPermaLink="false">jazz-radio-2026-12-30-ep04</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0900</pubDate>
+      <description>오늘의 주제: 루이의 웃는 노래 — 무대와 영화 속의 루이
+시즌 1 첫 회, 루이 암스트롱에서 뻗어 나가기. 62세에 비틀즈의 14주 연속 1위를 끊은 Hello, Dolly!, 교회의 항의를 부른 행진곡 When the Saints Go Marching In, 원작 배우 로테 레니아 앞에서 부른 Mack the Knife 세 곡의 사연을 담았습니다.
+
+🎧 재즈 라디오 플레이리스트 (Apple Music): https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm
+
+🎵 오늘의 3곡 (개별 Apple Music 링크):
+1. Hello, Dolly! (1964) — Louis Armstrong
+   https://music.apple.com/kr/album/hello-dolly/1422000964?i=1422000970
+2. When The Saints Go Marching In (1938) — Louis Armstrong
+   https://music.apple.com/kr/album/when-the-saints-go-marching-in/1815711425?i=1815712057
+3. Mack the Knife (1955) — Louis Armstrong
+   https://music.apple.com/kr/album/mack-the-knife/158662145?i=158662169</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;오늘의 주제:&lt;/strong&gt; 루이의 웃는 노래 — 무대와 영화 속의 루이&lt;/p&gt;&lt;p&gt;시즌 1 첫 회, 루이 암스트롱에서 뻗어 나가기. 62세에 비틀즈의 14주 연속 1위를 끊은 Hello, Dolly!, 교회의 항의를 부른 행진곡 When the Saints Go Marching In, 원작 배우 로테 레니아 앞에서 부른 Mack the Knife 세 곡의 사연을 담았습니다.&lt;/p&gt;&lt;p&gt;🎧 &lt;a href="https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm"&gt;재즈 라디오 플레이리스트 열기 (Apple Music)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;🎵 오늘의 3곡&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/hello-dolly/1422000964?i=1422000970"&gt;Hello, Dolly! (1964) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/when-the-saints-go-marching-in/1815711425?i=1815712057"&gt;When The Saints Go Marching In (1938) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/mack-the-knife/158662145?i=158662169"&gt;Mack the Knife (1955) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+      <enclosure url="https://ysgr93.github.io/MyRadio/jazz/episodes/2026-12-30-ep04.mp3" length="7328958" type="audio/mpeg" />
+      <itunes:duration>00:10:11</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-29 (화) — 스윙 보컬과 클라리넷 — 베니 굿맨과 빌리 홀리데이</title>
       <guid isPermaLink="false">jazz-radio-2026-12-29-ep03</guid>
