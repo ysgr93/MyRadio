@@ -6,7 +6,7 @@
     <atom:link href="https://ysgr93.github.io/MyRadio/jazz/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
     <description>평일 오후 3시에 도착하는 재즈 해설과 곡 사연</description>
-    <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:00:00 +0900</lastBuildDate>
     <generator>jazz-radio-rss</generator>
     <itunes:author>재즈 라디오</itunes:author>
     <itunes:block>Yes</itunes:block>
@@ -14,6 +14,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://ysgr93.github.io/MyRadio/jazz/cover.png" />
     <itunes:category text="Music" />
+    <item>
+      <title>2026-12-31 (목) — 루이가 부른 사랑 노래</title>
+      <guid isPermaLink="false">jazz-radio-2026-12-31-ep05</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0900</pubDate>
+      <description>오늘의 주제: 루이가 부른 사랑 노래
+시즌 1 A2, 루이 암스트롱의 사랑 노래 세 곡. 1950년 7개 버전이 동시 차트에 오른 해에 얼 하인스와 함께 녹음한 La Vie en Rose, 트럼펫을 내려놓고 목소리만으로 승부한 Blueberry Hill, 1931년 시카고 전성기 즉흥 탄식이 담긴 Stardust의 사연을 담았습니다.
+
+🎧 재즈 라디오 플레이리스트 (Apple Music): https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm
+
+🎵 오늘의 3곡 (개별 Apple Music 링크):
+1. La Vie en Rose (1950) — Louis Armstrong
+   https://music.apple.com/kr/album/la-vie-en-rose-single-version/1445668547?i=1445668827
+2. Blueberry Hill (1949) — Louis Armstrong
+   https://music.apple.com/kr/album/blueberry-hill-single-version/1425235202?i=1425236233
+3. Stardust (1931) — Louis Armstrong
+   https://music.apple.com/kr/album/stardust/193896088?i=193899350</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;오늘의 주제:&lt;/strong&gt; 루이가 부른 사랑 노래&lt;/p&gt;&lt;p&gt;시즌 1 A2, 루이 암스트롱의 사랑 노래 세 곡. 1950년 7개 버전이 동시 차트에 오른 해에 얼 하인스와 함께 녹음한 La Vie en Rose, 트럼펫을 내려놓고 목소리만으로 승부한 Blueberry Hill, 1931년 시카고 전성기 즉흥 탄식이 담긴 Stardust의 사연을 담았습니다.&lt;/p&gt;&lt;p&gt;🎧 &lt;a href="https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EB%9D%BC%EB%94%94%EC%98%A4/pl.u-oZyl3M1uvv9LJm"&gt;재즈 라디오 플레이리스트 열기 (Apple Music)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;🎵 오늘의 3곡&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/la-vie-en-rose-single-version/1445668547?i=1445668827"&gt;La Vie en Rose (1950) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/blueberry-hill-single-version/1425235202?i=1425236233"&gt;Blueberry Hill (1949) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://music.apple.com/kr/album/stardust/193896088?i=193899350"&gt;Stardust (1931) — Louis Armstrong&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+      <enclosure url="https://ysgr93.github.io/MyRadio/jazz/episodes/2026-12-31-ep05.mp3" length="7084138" type="audio/mpeg" />
+      <itunes:duration>00:09:50</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-30 (수) — 루이의 웃는 노래 — 무대와 영화 속의 루이</title>
       <guid isPermaLink="false">jazz-radio-2026-12-30-ep04</guid>
